@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro.in — Video Editing & Social Media Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="scroll-bar"></div>
+  <div id="cursor-glow"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Edit<span>karo</span>.in</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="close-btn" onclick="closeMenu()">✕</button>
+    <a href="index.html" onclick="closeMenu()">Home</a>
+    <a href="portfolio.html" onclick="closeMenu()">Portfolio</a>
+    <a href="about.html" onclick="closeMenu()">About</a>
+    <a href="contact.html" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span></span>
+        India's Creative Video Editing Studio
+      </div>
+      <h1>
+        We Make Your Brand
+        <em>Unforgettable</em>
+      </h1>
+      <p>Social media marketing and video editing crafted for the modern creator economy. From reels to cinematic long-form — we make every frame count.</p>
+      <div class="hero-btns">
+        <a href="portfolio.html" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          View Our Work
+        </a>
+        <a href="contact.html" class="btn-outline">Start a Project</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-cards">
+        <div class="hero-card glass-card">
+          <div class="num counter" data-target="500" data-suffix="+">0+</div>
+          <div class="label">Videos Edited</div>
+        </div>
+        <div class="hero-card glass-card">
+          <div class="num counter" data-target="50" data-suffix="+">0+</div>
+          <div class="label">Happy Clients</div>
+        </div>
+        <div class="hero-card glass-card">
+          <div class="num counter" data-target="10" data-suffix="+">0+</div>
+          <div class="label">Edit Categories</div>
+        </div>
+        <div class="hero-card glass-card">
+          <div class="num counter" data-target="100" data-suffix="%">0%</div>
+          <div class="label">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services reveal">
+    <div class="services-header">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-heading">Every Format. Every <em>Platform.</em></h2>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8">
+            <rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+            <line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+          </svg>
+        </div>
+        <h3>Short-Form Reels</h3>
+        <p>Instagram Reels, YouTube Shorts, and TikToks that stop the scroll and hold attention from the first frame.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8">
+            <polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/>
+          </svg>
+        </div>
+        <h3>Long-Form Videos</h3>
+        <p>YouTube videos, documentaries, and brand films edited with precision pacing and cinematic flow.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/>
+          </svg>
+        </div>
+        <h3>Gaming Edits</h3>
+        <p>High-energy gaming montages and highlights built for YouTube and Twitch audiences.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+        </div>
+        <h3>eCommerce Ads</h3>
+        <p>Product videos and ad creatives designed to convert — for Meta, Google, and marketplaces.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8">
+            <circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/>
+          </svg>
+        </div>
+        <h3>Color Grading</h3>
+        <p>Cinematic color grading and LUT application that gives your footage a distinctive, professional look.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rose)" stroke-width="1.8">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h3>Anime & Motion</h3>
+        <p>Anime-style edits, motion graphics, and animated overlays that make your content stand out visually.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials reveal">
+    <span class="section-label">What Clients Say</span>
+    <h2 class="section-heading">Results That <em>Speak</em></h2>
+    <div class="testimonials-grid">
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Editkaro transformed our brand's Instagram. Our reels consistently hit 100k+ views now. The quality and turnaround time are unmatched."</p>
+        <div class="testi-author">Sneha R.</div>
+        <div class="testi-role">Fashion Brand Founder</div>
+      </div>
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"We needed a YouTube channel launched in two weeks. Editkaro delivered 8 fully edited videos on time. Subscriber growth was immediate."</p>
+        <div class="testi-author">Vikram M.</div>
+        <div class="testi-role">Tech YouTuber</div>
+      </div>
+
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our product ad campaign ROAS went from 1.8x to 4.2x after switching to Editkaro's creatives. They understand what converts."</p>
+        <div class="testi-author">Ayesha K.</div>
+        <div class="testi-role">eCommerce Store Owner</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="email-section reveal">
+    <div class="email-box">
+      <span class="section-label">Stay in the Loop</span>
+      <h2 class="section-heading">Get Our Latest Work & <em>Offers</em></h2>
+      <p style="color:var(--text-mid);font-size:15px;margin-top:12px;font-weight:300;">New edits, tips, and exclusive deals — straight to your inbox. No spam.</p>
+      <div class="email-form">
+        <input type="email" id="emailInput" placeholder="your@email.com">
+        <button class="btn-primary" onclick="submitEmail()">Subscribe</button>
+      </div>
+      <p id="emailMsg"></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Edit<span>karo</span>.in</div>
+    <p>India's creative video editing studio — built for brands, creators, and businesses.</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="social-links">
+      <a href="#" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="YouTube">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+          <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+    </div>
+    <p style="margin-top:28px;font-size:12px;">© 2025 Editkaro.in — All rights reserved.</p>
+  </footer>
+
+  <button id="back-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
