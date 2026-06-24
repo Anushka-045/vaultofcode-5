@@ -108,7 +108,7 @@ function submitContact() {
   const btn = document.querySelector('.contact-form-box .btn-primary');
   if (btn) btn.textContent = 'Sending...';
 
-  const SHEET_URL = 'https://script.google.com/macros/s/AKfycbzpJkS4BxjNWxYWnVrZDEapj4-uq5txapr3il6Cfzv8AI5Pq42Ztp_ico9RnFy0UaZQAA/exec';
+  const SHEET_URL = 'https://script.google.com/macros/s/AKfycby5eMXrHWGQp6dKSyagSiQBtoitojHrpgnGsUuDppoPtDzPenoccX2K0L97lurZvHyc/exec';
 
   fetch(SHEET_URL, {
     method: 'POST',
